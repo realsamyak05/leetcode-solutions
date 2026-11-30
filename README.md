@@ -36,4 +36,20 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/realsamyak05/leetcode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/realsamyak05/leetcode-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Array
+|  |
+| ------- |
+| [1354-find-players-with-zero-or-one-losses](https://github.com/realsamyak05/leetcode-solutions/tree/master/1354-find-players-with-zero-or-one-losses) |
+## Hash Table
+|  |
+| ------- |
+| [1354-find-players-with-zero-or-one-losses](https://github.com/realsamyak05/leetcode-solutions/tree/master/1354-find-players-with-zero-or-one-losses) |
+## Sorting
+|  |
+| ------- |
+| [1354-find-players-with-zero-or-one-losses](https://github.com/realsamyak05/leetcode-solutions/tree/master/1354-find-players-with-zero-or-one-losses) |
+## Counting
+|  |
+| ------- |
+| [1354-find-players-with-zero-or-one-losses](https://github.com/realsamyak05/leetcode-solutions/tree/master/1354-find-players-with-zero-or-one-losses) |
 <!---LeetCode Topics End-->
